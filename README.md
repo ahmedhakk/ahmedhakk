@@ -1,25 +1,99 @@
-<h1 align="center">Hi 👋 I'm Ahmed Ali</h1>
-<h3 align="center">A Passionate & Innovative Full Stack Developer</h3>
-<h4 align="center">Vue, React, TypeScript, GraphQL, Node.js</h4> 
-<p align="center"><a href="https://www.linkedin.com/in/ahmed-mohamed-a022041b3/" target="_blank"> <img src="https://www.citypng.com/public/uploads/preview/hd-linkedin-official-logo-transparent-background-31623962207jz85kqlqot.png" alt="vue"  height="40"/> </a></p>
+# Hi 👋, I'm Ahmed Mohamed
 
-<h3 align="left">About</h3>
+### Full-Stack Developer | Node.js · NestJS · React · Next.js · Vue.js · TypeScript
 
-🔭 **I’m currently working at** [Payiano](https://payiano.com/) <br />
-💬 **Ask me about** Vue.JS, React.JS, Javascript, TypeScript, Node.JS, Nuxt.JS, Next.JS, MongoDB, GraphQL, PostgreSQL, Git <br />
-📫 **How to reach me:** 📧 ahmed.ali.shaheenn@gmail.com 📞 [+201211119412](+201211119412) <br />
+Full-Stack Developer with **5+ years of experience** building scalable web applications and SaaS platforms, combining backend development with strong frontend architecture expertise.
 
-<h3 align="left">Skills</h3>
+I specialize in developing **end-to-end solutions**, from REST APIs, database integrations, and backend services to complex frontend applications and responsive user interfaces.
 
-𝐅𝐫𝐨𝐧𝐭-𝐞𝐧𝐝 𝐒𝐤𝐢𝐥𝐥𝐬 <br />
-Vue.JS | JavaScript | Nuxt.JS | React | Next.JS | TypeScript | GraphQL | Ajax | Vuex | Redux | Vue Router | HTML | HTML5 | CSS | CSS3 | Sass | Jest | Pug.JS | Bootstrap | Vuetify | Tailwind.CSS | jQuery | Charts.JS | Highcharts
+---
 
-𝐁𝐚𝐜𝐤-𝐞𝐧𝐝 𝐒𝐤𝐢𝐥𝐥𝐬 <br />
-OOP | SQL | MySQL | MongoDB | PostgreSQL | Node.JS | Express | Prisma | Mongoose | Sockets | Restful API | GraphQL
+## 👨‍💻 About Me
 
-𝐎𝐭𝐡𝐞𝐫 <br />
-Git | PWA | AWS | GCP | ES6 | MVC | SSR | Apache | VSC | Scrum/Agile | CI/CD
+- 💼 Currently working as a **Full-Stack Developer at Dreams**, building SaaS products for workflow automation, messaging, and CRM.
+- 🚀 Experienced in building applications using **Node.js, NestJS, React, Next.js, Vue.js, Nuxt.js, and TypeScript**.
+- ⚙️ Working with REST APIs, authentication, database integrations, third-party services, and scalable application architecture.
+- 🧩 Experienced in building complex workflow editors, reusable component systems, and state management solutions.
+- 🌍 Building bilingual English/Arabic applications with full **RTL/LTR support**.
+- 📚 Continuously improving my knowledge of backend architecture, system design, and software engineering.
+- 📫 Reach me at **ahmad.mohamed.me@gmail.com**.
 
-<br /><br />
+---
 
-<p align="left"><a href="https://v2.vuejs.org/" target="_blank"> <img src="https://v2.vuejs.org/images/logo.svg" alt="vue" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>  <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank"> <img src="https://image.pngaaa.com/779/6447779-middle.png" alt="Tailwind.CSS" width="70" height="40"/> </a><a href="https://www.highcharts.com/" target="_blank"> <img src="https://wp-assets.highcharts.com/svg/logo2021.svg" alt="highcharts" width="40" height="40"/> </a> </p>
+## 🛠️ Tech Stack
+
+### Backend Development
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge)
+
+### Frontend Development
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![Nuxt.js](https://img.shields.io/badge/Nuxt.js-002E3B?style=for-the-badge&logo=nuxt&logoColor=00DC82)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+
+### State Management & UI
+
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-433E38?style=for-the-badge)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+![React Flow](https://img.shields.io/badge/React_Flow-FF0072?style=for-the-badge)
+
+### Databases & ORM
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+
+### DevOps, Testing & Tools
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+## 🚀 What I Work On
+
+**SaaS & Workflow Automation**
+- Visual workflow editors with complex graph-based validation and extensible architectures.
+- Automation platforms integrating messaging, AI, CRM, and external APIs.
+- Reusable frontend components and scalable application structures.
+
+**Backend & API Development**
+- REST APIs using Node.js and NestJS.
+- Authentication, authorization, validation, and third-party integrations.
+- Database integration and structured backend services.
+
+**Frontend Architecture**
+- React, Next.js, Vue.js, and Nuxt.js applications.
+- Complex state management with Zustand, Redux, and TanStack Query.
+- Responsive, bilingual interfaces with RTL/LTR support.
+
+---
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-mohamed-a022041b3/)
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmad.mohamed.me@gmail.com)
