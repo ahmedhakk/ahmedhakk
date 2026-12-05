@@ -2,7 +2,7 @@
 
 ### Full-Stack Developer | Node.js · NestJS · React · Next.js · Vue.js · TypeScript
 
-Full-Stack Developer with **5+ years of experience** building scalable web applications and SaaS platforms, combining backend development with strong frontend architecture expertise.
+Full-Stack Developer with **4+ years of experience** building scalable web applications and SaaS platforms, combining backend development with strong frontend architecture expertise.
 
 I specialize in developing **end-to-end solutions**, from REST APIs, database integrations, and backend services to complex frontend applications and responsive user interfaces.
 
